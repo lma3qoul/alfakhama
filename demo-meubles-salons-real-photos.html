@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>دار الأطلس للصالونات والأفرشة | كتالوج المصنع 2026</title>
+<style>
+  :root {
+    --primary: #1a2639;
+    --accent: #c88a2b;
+    --accent-dark: #9e6b1b;
+    --bg: #f1f3f6;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e2e8f0;
+    --wa: #16a34a;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.35; padding-bottom: 68px; }
+  .top-ticker { background: var(--primary); color: #fff; font-size: 11px; padding: 5px 8px; text-align: center; font-weight: 600; border-bottom: 2px solid var(--accent); }
+  header { background: var(--card); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+  .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 7px 10px; gap: 6px; }
+  .brand { display: flex; align-items: center; gap: 7px; }
+  .brand-logo { width: 34px; height: 34px; background: linear-gradient(135deg, var(--primary), #2d4059); color: var(--accent); border-radius: 7px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; border: 1px solid var(--accent); flex-shrink: 0; }
+  .brand-info h1 { font-size: 13.5px; font-weight: 800; color: var(--primary); line-height: 1.2; }
+  .brand-info span { font-size: 10px; color: var(--muted); display: block; }
+  .nav-actions { display: flex; gap: 5px; }
+  .btn-pill { border: 1px solid var(--border); background: #f8fafc; color: var(--primary); padding: 5px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; cursor: pointer; }
+  .search-bar { padding: 0 10px 7px; display: flex; gap: 6px; }
+  .search-bar input { flex: 1; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 7px; font-size: 12px; background: #f8fafc; outline: none; }
+  .search-bar input:focus { border-color: var(--accent); background: #fff; }
+  .trust-strip { display: grid; grid-template-columns: repeat(4, 1fr); background: #fffbeb; border-bottom: 1px solid #fde68a; padding: 5px 4px; text-align: center; }
+  .trust-cell { border-inline-end: 1px solid #fde68a; padding: 0 2px; }
+  .trust-cell:last-child { border-inline-end: none; }
+  .trust-cell b { display: block; font-size: 10px; color: var(--primary); }
+  .trust-cell span { font-size: 9px; color: var(--accent-dark); font-weight: 600; }
+  .tabs-wrap { background: var(--card); padding: 6px 10px; display: flex; gap: 6px; overflow-x: auto; border-bottom: 1px solid var(--border); scrollbar-width: none; }
+  .tabs-wrap::-webkit-scrollbar { display: none; }
+  .tab-btn { white-space: nowrap; padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); background: #f8fafc; font-size: 11px; font-weight: 700; color: var(--text); cursor: pointer; }
+  .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .container { max-width: 1100px; margin: 0 auto; padding: 7px; }
+  .sec-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px; background: var(--card); padding: 6px 9px; border-radius: 7px; border-inline-start: 4px solid var(--accent); }
+  .sec-bar h2 { font-size: 12.5px; font-weight: 800; color: var(--primary); }
+  .sec-bar span { font-size: 10px; color: var(--danger); font-weight: 700; background: #fef2f2; padding: 2px 6px; border-radius: 4px; }
+  /* Dense 2-Column Mobile / 4-Column Desktop Grid */
+  .dense-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
+  @media (min-width: 768px) { .dense-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; } }
+  .p-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; position: relative; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .p-media { height: 132px; position: relative; overflow: hidden; background: #e5e7eb; cursor: zoom-in; }
+  .p-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+  .p-card:hover .p-media img { transform: scale(1.04); }
+  .badge-disc { position: absolute; top: 5px; inset-inline-start: 5px; background: var(--danger); color: #fff; font-size: 9.5px; font-weight: 800; padding: 2px 5px; border-radius: 4px; z-index: 2; box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+  .badge-zoom { position: absolute; top: 5px; inset-inline-end: 5px; background: rgba(17,24,39,0.65); color: #fff; font-size: 9px; padding: 2px 5px; border-radius: 4px; z-index: 2; }
+  .badge-ref { position: absolute; bottom: 4px; inset-inline-end: 5px; background: rgba(17,24,39,0.78); color: #fff; font-size: 8.5px; padding: 1px 5px; border-radius: 3px; font-family: monospace; z-index: 2; }
+  .p-body { padding: 7px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+  .p-cat { font-size: 9.5px; color: var(--accent-dark); font-weight: 700; margin-bottom: 2px; }
+  .p-title { font-size: 11.8px; font-weight: 800; color: var(--text); line-height: 1.25; margin-bottom: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .p-specs { font-size: 9.8px; color: var(--muted); background: #f8fafc; padding: 3px 5px; border-radius: 4px; margin-bottom: 5px; border: 1px solid #f1f5f9; }
+  .p-meta { display: flex; justify-content: space-between; align-items: center; font-size: 9.5px; color: #b45309; font-weight: 700; margin-bottom: 4px; }
+  .p-price-row { display: flex; align-items: baseline; gap: 5px; margin-bottom: 6px; }
+  .p-price { font-size: 14px; font-weight: 900; color: var(--primary); }
+  .p-old { font-size: 10px; color: #9ca3af; text-decoration: line-through; }
+  .btn-order { width: 100%; background: var(--wa); color: #fff; border: none; border-radius: 5px; padding: 6px 4px; font-size: 11px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px; }
+  .calc-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-top: 10px; border-top: 3px solid var(--primary); }
+  .calc-box h3 { font-size: 13px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+  .calc-box p { font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+  .calc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  @media (min-width: 768px) { .calc-grid { grid-template-columns: repeat(4, 1fr); } }
+  .calc-grid input, .calc-grid select { width: 100%; padding: 7px 8px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 11.5px; background: #f8fafc; }
+  .calc-res { margin-top: 8px; background: #fffbeb; border: 1px dashed var(--accent); padding: 8px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .calc-res b { font-size: 13.5px; color: var(--primary); }
+  .info-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 10px; }
+  .info-card { background: var(--card); border: 1px solid var(--border); border-radius: 7px; padding: 8px; font-size: 11px; }
+  .info-card b { display: block; color: var(--primary); margin-bottom: 2px; font-size: 11.5px; }
+  footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 14px 10px; margin-top: 12px; font-size: 11px; }
+  footer a { color: #fbbf24; text-decoration: none; font-weight: 700; }
+  /* Fixed Bottom Bar instead of overlapping button */
+  .bottom-bar { position: fixed; bottom: 0; inset-inline: 0; background: #ffffff; border-top: 1px solid var(--border); padding: 7px 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; z-index: 99; box-shadow: 0 -2px 8px rgba(0,0,0,0.06); }
+  .bottom-bar a { flex: 1; text-align: center; padding: 8px; border-radius: 6px; font-size: 12px; font-weight: 800; text-decoration: none; }
+  .btn-call { background: var(--primary); color: #fff; }
+  .btn-wa-bar { background: var(--wa); color: #fff; }
+  /* Lightbox & QR Modals */
+  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.92); z-index: 999; align-items: center; justify-content: center; padding: 14px; }
+  .qr-card { background: #fff; border-radius: 14px; max-width: 340px; width: 100%; padding: 18px; text-align: center; border-top: 5px solid var(--accent); }
+  .qr-box { margin: 12px auto; width: 170px; height: 170px; border: 2px solid var(--primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; background: #fff; }
+  .img-modal-box { background: #fff; border-radius: 12px; max-width: 420px; width: 100%; overflow: hidden; }
+  .img-modal-box img { width: 100%; max-height: 300px; object-fit: cover; display: block; }
+  .img-modal-body { padding: 12px; }
+</style>
+</head>
+<body>
+
+<div class="top-ticker" data-ar="🚚 توصيل وتركيب مجاني بأولاد تايمة، تارودانت، إنزكان وأكادير • الدفع عند الاستلام" data-fr="🚚 Livraison & Montage GRATUITS à Oulad Teima, Taroudant, Inezgane & Agadir • Paiement à la livraison">
+  🚚 توصيل وتركيب مجاني بأولاد تايمة، تارودانت، إنزكان وأكادير • الدفع عند الاستلام
+</div>
+
+<header>
+  <div class="nav-top">
+    <div class="brand">
+      <div class="brand-logo">DA</div>
+      <div class="brand-info">
+        <h1 data-ar="دار الأطلس للصالونات والأفرشة" data-fr="Dar Al Atlas Salons & Literie">دار الأطلس للصالونات والأفرشة</h1>
+        <span data-ar="شارع هارون الرشيد • أولاد تايمة (هوارة)" data-fr="Av. Haroun Errachid • Oulad Teima">شارع هارون الرشيد • أولاد تايمة (هوارة)</span>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-pill" onclick="openQR()">QR 📲</button>
+      <button class="btn-pill" id="langBtn" onclick="toggleLang()">FR</button>
+    </div>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="searchInput" onkeyup="searchProducts()" placeholder="ابحث عن: صالون ملكي، سيجور L، ماطلا طبي، طاولة..." data-ar-ph="ابحث عن: صالون ملكي، سيجور L، ماطلا طبي، طاولة..." data-fr-ph="Rechercher : Salon Royal, Séjour L, Matelas, Table...">
+  </div>
+</header>
+
+<div class="trust-strip">
+  <div class="trust-cell"><b data-ar="ضمان 5 سنوات" data-fr="Garantie 5 Ans">ضمان 5 سنوات</b><span data-ar="خشب وبونج 33" data-fr="Bois & Mousse 33">خشب وبونج 33</span></div>
+  <div class="trust-cell"><b data-ar="أثمنة المعمل" data-fr="Prix Usine">أثمنة المعمل</b><span data-ar="توفير حتى 30%" data-fr="Économie -30%">توفير حتى 30%</span></div>
+  <div class="trust-cell"><b data-ar="توصيل 48h" data-fr="Livraison 48h">توصيل 48h</b><span data-ar="مجاناً بسوس" data-fr="Gratuite Souss">مجاناً بسوس</span></div>
+  <div class="trust-cell"><b data-ar="قياس مجاني" data-fr="Mesure Gratuite">قياس مجاني</b><span data-ar="زيارة لمنزلك" data-fr="À domicile">زيارة لمنزلك</span></div>
+</div>
+
+<div class="tabs-wrap">
+  <button class="tab-btn active" onclick="filterCat('all', this)" data-ar="الكل (6)" data-fr="Tout (6)">الكل (6)</button>
+  <button class="tab-btn" onclick="filterCat('salon', this)" data-ar="صالونات مغربية" data-fr="Salons Marocains">صالونات مغربية</button>
+  <button class="tab-btn" onclick="filterCat('sejour', this)" data-ar="سيجورات عصرية" data-fr="Séjours Modernes">سيجورات عصرية</button>
+  <button class="tab-btn" onclick="filterCat('literie', this)" data-ar="أفرشة طبية" data-fr="Literie Orthopédique">أفرشة طبية</button>
+  <button class="tab-btn" onclick="filterCat('table', this)" data-ar="طاولات وديكور" data-fr="Tables & Déco">طاولات وديكور</button>
+</div>
+
+<div class="container">
+  <div class="sec-bar">
+    <h2 data-ar="موديلات المعرض الحقيقية (اضغط على الصورة للتكبير)" data-fr="Modèles Réels (Cliquez sur la photo pour agrandir)">موديلات المعرض الحقيقية (اضغط على الصورة للتكبير)</h2>
+    <span data-ar="🔥 تخفيضات 2026" data-fr="🔥 Promos 2026">🔥 تخفيضات 2026</span>
+  </div>
+
+  <div class="dense-grid" id="productGrid">
+    <!-- Product 1: Moroccan Salon -->
+    <div class="p-card" data-cat="salon">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-18%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="صالون مغربي فاخر">
+        <span class="badge-ref">REF-SL01</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="صالون مغربي ملكي" data-fr="Salon Marocain Royal">صالون مغربي ملكي</div>
+          <div class="p-title" data-ar="طقم صالون 12 متر خشب الشوك + بونج كينغ 33 + ثوب مطروز" data-fr="Salon complet 12m Bois Chêne + Mousse 33 + Tissu Brodé">طقم صالون 12 متر خشب الشوك + بونج كينغ 33 + ثوب مطروز</div>
+          <div class="p-specs" data-ar="16 مخدة + 3 طاولات • ضمان 5 سنوات" data-fr="16 coussins + 3 tables • Garantie 5 ans">16 مخدة + 3 طاولات • ضمان 5 سنوات</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 4.9 (42)</span><span data-ar="متوفر" data-fr="En stock">متوفر</span></div>
+          <div class="p-price-row"><span class="p-price">6,800 DH</span><span class="p-old">8,300 DH</span></div>
+          <button class="btn-order" onclick="orderItem('طقم صالون 12 متر ملكي (6,800 DH) - REF-SL01')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2: Modern L-Shape Sofa -->
+    <div class="p-card" data-cat="sejour">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-15%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="سيجور عصري L">
+        <span class="badge-ref">REF-SJ02</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="سيجور عصري L" data-fr="Séjour Moderne L">سيجور عصري L</div>
+          <div class="p-title" data-ar="فوتوي زاوية L قابل للتحويل إلى سرير مع صندوق تخزين" data-fr="Canapé d'angle L convertible en lit avec coffre">فوتوي زاوية L قابل للتحويل إلى سرير مع صندوق تخزين</div>
+          <div class="p-specs" data-ar="2.80m × 2.00m • ثوب ضد البقع" data-fr="2.80m × 2.00m • Tissu anti-tache">2.80m × 2.00m • ثوب ضد البقع</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 4.8 (31)</span><span data-ar="توصيل فوري" data-fr="Livraison 24h">توصيل فوري</span></div>
+          <div class="p-price-row"><span class="p-price">3,950 DH</span><span class="p-old">4,650 DH</span></div>
+          <button class="btn-order" onclick="orderItem('فوتوي زاوية L سرير (3,950 DH) - REF-SJ02')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3: Orthopedic Mattress & Bed -->
+    <div class="p-card" data-cat="literie">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-21%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="ماطلا طبي وسرير">
+        <span class="badge-ref">REF-MT03</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="أفرشة طبية" data-fr="Literie Médicale">أفرشة طبية</div>
+          <div class="p-title" data-ar="ماطلا طبي أورتوبيدي 160×190 سمك 26 سم + ناموسية مبطنة" data-fr="Matelas Orthopédique 160×190 ép. 26cm + Sommier">ماطلا طبي أورتوبيدي 160×190 سمك 26 سم + ناموسية مبطنة</div>
+          <div class="p-specs" data-ar="ضمان 7 سنوات • +2 وسائد طبية" data-fr="Garantie 7 ans • +2 oreillers">ضمان 7 سنوات • +2 وسائد طبية</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 5.0 (58)</span><span data-ar="الأكثر مبيعاً" data-fr="Top Vente">الأكثر مبيعاً</span></div>
+          <div class="p-price-row"><span class="p-price">2,450 DH</span><span class="p-old">3,100 DH</span></div>
+          <button class="btn-order" onclick="orderItem('ماطلا طبي + ناموسية 160x190 (2,450 DH) - REF-MT03')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4: Marble Coffee Tables -->
+    <div class="p-card" data-cat="table">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-23%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80" alt="طاولات صالون رخامية">
+        <span class="badge-ref">REF-TB04</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="طاولات صالون" data-fr="Tables de Salon">طاولات صالون</div>
+          <div class="p-title" data-ar="طقم 3 طاولات صالون سطح رخامي مقاوم للخدش + أرجل خشب منقوش" data-fr="Pack 3 Tables Salon plateau marbré + pieds sculptés">طقم 3 طاولات صالون سطح رخامي مقاوم للخدش + أرجل خشب منقوش</div>
+          <div class="p-specs" data-ar="طاولة وسطى + 2 طاولات جانبية" data-fr="1 table centrale + 2 guéridons">طاولة وسطى + 2 طاولات جانبية</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 4.7 (19)</span><span data-ar="متوفر" data-fr="En stock">متوفر</span></div>
+          <div class="p-price-row"><span class="p-price">1,650 DH</span><span class="p-old">2,150 DH</span></div>
+          <button class="btn-order" onclick="orderItem('طقم 3 طاولات رخامية (1,650 DH) - REF-TB04')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5: Modern Beldi Salon -->
+    <div class="p-card" data-cat="salon">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-16%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="سدادر كابيتوني موبرة">
+        <span class="badge-ref">REF-SL05</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="صالون بلدي عصري" data-fr="Salon Beldi Moderne">صالون بلدي عصري</div>
+          <div class="p-title" data-ar="سدادر كابيتوني موبرة ملكية 8 متر + 12 مخدة مطروزة" data-fr="Sedari Capitonné Velours Royal 8m + 12 coussins">سدادر كابيتوني موبرة ملكية 8 متر + 12 مخدة مطروزة</div>
+          <div class="p-specs" data-ar="ألوان متعددة • تفصيل حسب الطلب" data-fr="Plusieurs coloris • Sur mesure">ألوان متعددة • تفصيل حسب الطلب</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 4.9 (27)</span><span data-ar="جاهز" data-fr="Prêt">جاهز</span></div>
+          <div class="p-price-row"><span class="p-price">4,400 DH</span><span class="p-old">5,250 DH</span></div>
+          <button class="btn-order" onclick="orderItem('سدادر كابيتوني 8 متر (4,400 DH) - REF-SL05')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6: 3+1+1 Sofa Set -->
+    <div class="p-card" data-cat="sejour">
+      <div class="p-media" onclick="previewProduct(this)">
+        <span class="badge-disc">-20%</span>
+        <span class="badge-zoom">🔍</span>
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80" alt="أريكة استقبال 3 مقاعد">
+        <span class="badge-ref">REF-SJ06</span>
+      </div>
+      <div class="p-body">
+        <div>
+          <div class="p-cat" data-ar="فوتوي 3 مقاعد" data-fr="Fauteuil 3 Places">فوتوي 3 مقاعد</div>
+          <div class="p-title" data-ar="أريكة استقبال 3 مقاعد + 2 فوتوي فردي + بوف وسطى" data-fr="Canapé 3 places + 2 fauteuils + Pouf central">أريكة استقبال 3 مقاعد + 2 فوتوي فردي + بوف وسطى</div>
+          <div class="p-specs" data-ar="هيكل خشب زان • بونج عالي المرونة" data-fr="Structure Hêtre • Haute résilience">هيكل خشب زان • بونج عالي المرونة</div>
+        </div>
+        <div>
+          <div class="p-meta"><span>★ 4.8 (15)</span><span data-ar="متوفر" data-fr="En stock">متوفر</span></div>
+          <div class="p-price-row"><span class="p-price">3,200 DH</span><span class="p-old">4,000 DH</span></div>
+          <button class="btn-order" onclick="orderItem('طقم أريكة 3+1+1 مع بوف (3,200 DH) - REF-SJ06')" data-ar="اطلب عبر واتساب" data-fr="Commander WhatsApp">اطلب عبر واتساب</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Size Calculator -->
+  <div class="calc-box">
+    <h3 data-ar="📐 حاسبة تفصيل الصالون بالمتر (تقدير فوري)" data-fr="📐 Calculateur Salon sur Mesure (Devis Instantané)">📐 حاسبة تفصيل الصالون بالمتر (تقدير فوري)</h3>
+    <p data-ar="أدخل طول الصالون بالمتر ونوع الخشب والبونج للحصول على الثمن التقريبي وطلب زيارة قياس مجانية:" data-fr="Entrez la longueur en mètres et la qualité pour estimer le prix et demander une mesure gratuite :">أدخل طول الصالون بالمتر ونوع الخشب والبونج للحصول على الثمن التقريبي وطلب زيارة قياس مجانية:</p>
+    <div class="calc-grid">
+      <input type="number" id="metersInput" value="10" min="3" max="40" oninput="calcSalon()" placeholder="عدد الأمتار (مثلاً 10)">
+      <select id="qualitySelect" onchange="calcSalon()">
+        <option value="550" data-ar="باقة اقتصادية (550 DH/متر)" data-fr="Pack Éco (550 DH/m)">باقة اقتصادية (550 DH/متر)</option>
+        <option value="750" selected data-ar="باقة ممتازة خشب شوك + بونج 33 (750 DH/متر)" data-fr="Pack Confort Chêne + M33 (750 DH/m)">باقة ممتازة خشب شوك + بونج 33 (750 DH/متر)</option>
+        <option value="980" data-ar="باقة ملكية منقوشة كاملة (980 DH/متر)" data-fr="Pack Royal Sculpté (980 DH/m)">باقة ملكية منقوشة كاملة (980 DH/متر)</option>
+      </select>
+      <input type="text" id="cityInput" placeholder="المدينة / الحي (مثلاً: أولاد تايمة)" data-ar-ph="المدينة / الحي (مثلاً: أولاد تايمة)" data-fr-ph="Ville / Quartier (ex: Oulad Teima)">
+      <button class="btn-order" onclick="sendCustomQuote()" data-ar="أرسل القياس لواتساب المعمل" data-fr="Envoyer Devis WhatsApp">أرسل القياس لواتساب المعمل</button>
+    </div>
+    <div class="calc-res">
+      <span style="font-size:11px;font-weight:700;" data-ar="الثمن التقديري الشامل:" data-fr="Estimation Totale :">الثمن التقديري الشامل:</span>
+      <b id="totalEst">7,500 DH</b>
+    </div>
+  </div>
+
+  <!-- Hours & Location -->
+  <div class="info-strip">
+    <div class="info-card">
+      <b data-ar="🕒 أوقات العمل بالمعرض" data-fr="🕒 Horaires Showroom">🕒 أوقات العمل بالمعرض</b>
+      <span data-ar="الإثنين - السبت: 09:30 إلى 20:30" data-fr="Lun - Sam : 09h30 à 20h30">الإثنين - السبت: 09:30 إلى 20:30</span>
+    </div>
+    <div class="info-card">
+      <b data-ar="📍 الموقع الجغرافي GPS" data-fr="📍 Localisation GPS">📍 الموقع الجغرافي GPS</b>
+      <a href="https://maps.google.com/?q=Oulad+Teima" target="_blank" style="color:var(--accent-dark);font-weight:700;text-decoration:none;" data-ar="اضغط لفتح المسار في الخريطة ↗" data-fr="Ouvrir sur Google Maps ↗">اضغط لفتح المسار في الخريطة ↗</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p style="margin-bottom:4px;font-weight:700;color:#fff;" data-ar="دار الأطلس للصالونات والأفرشة • أولاد تايمة" data-fr="Dar Al Atlas Salons & Literie • Oulad Teima">دار الأطلس للصالونات والأفرشة • أولاد تايمة</p>
+  <p>TiqaPro Digital • المعقول ديجيتال | <a href="https://tiqapro.com" target="_blank">tiqapro.com</a> | +212 600 044 893</p>
+</footer>
+
+<!-- Bottom Action Bar -->
+<div class="bottom-bar">
+  <a href="tel:+212600044893" class="btn-call" data-ar="📞 اتصل بالمعرض" data-fr="📞 Appeler">📞 اتصل بالمعرض</a>
+  <a href="https://wa.me/212600044893?text=السلام%20عليكم،%20بغيت%20نستفسر%20على%20الصالونات%20والأفرشة" target="_blank" class="btn-wa-bar" data-ar="💬 واتساب مباشر" data-fr="💬 WhatsApp Direct">💬 واتساب مباشر</a>
+</div>
+
+<!-- Image Preview Modal -->
+<div id="imgModal" class="modal-bg" onclick="if(event.target===this) this.style.display='none'">
+  <div class="img-modal-box">
+    <img id="modalImg" src="" alt="">
+    <div class="img-modal-body">
+      <h4 id="modalTitle" style="font-size:14px;font-weight:800;color:var(--primary);margin-bottom:4px;"></h4>
+      <p id="modalSpecs" style="font-size:11px;color:var(--muted);margin-bottom:8px;"></p>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <b id="modalPrice" style="font-size:16px;color:var(--primary);"></b>
+        <button onclick="document.getElementById('imgModal').style.display='none'" style="border:1px solid #ccc;background:#f3f4f6;padding:4px 10px;border-radius:5px;font-size:11px;font-weight:700;">إغلاق ✕</button>
+      </div>
+      <button id="modalWaBtn" class="btn-order" style="padding:9px;font-size:12px;">اطلب هذا الموديل الآن عبر واتساب 💬</button>
+    </div>
+  </div>
+</div>
+
+<!-- QR Card Modal -->
+<div id="qrView" class="modal-bg" onclick="if(event.target===this) closeQR()">
+  <div class="qr-card">
+    <h3 style="color:var(--primary);font-size:15px;font-weight:800;">دار الأطلس للصالونات والأفرشة</h3>
+    <p style="font-size:11px;color:var(--muted);margin-top:2px;">امسح الرمز لتصفح الكتالوج وحاسبة الأثمنة مباشرة</p>
+    <div class="qr-box">
+      <svg width="140" height="140" viewBox="0 0 100 100" fill="#1a2639">
+        <rect x="10" y="10" width="25" height="25" fill="none" stroke="#1a2639" stroke-width="5"/><rect x="17" y="17" width="11" height="11"/>
+        <rect x="65" y="10" width="25" height="25" fill="none" stroke="#1a2639" stroke-width="5"/><rect x="72" y="17" width="11" height="11"/>
+        <rect x="10" y="65" width="25" height="25" fill="none" stroke="#1a2639" stroke-width="5"/><rect x="17" y="72" width="11" height="11"/>
+        <rect x="42" y="12" width="6" height="16"/><rect x="52" y="18" width="6" height="12"/><rect x="12" y="44" width="18" height="6"/><rect x="36" y="42" width="12" height="12"/><rect x="55" y="44" width="14" height="6"/><rect x="75" y="42" width="13" height="14"/><rect x="44" y="62" width="8" height="18"/><rect x="60" y="66" width="12" height="12"/><rect x="78" y="65" width="10" height="23"/><rect x="58" y="84" width="14" height="6"/>
+      </svg>
+    </div>
+    <p style="font-size:11px;font-weight:700;color:var(--primary);margin-bottom:10px;">fakhama.tiqapro.com</p>
+    <button class="btn-order" onclick="closeQR()">إغلاق البطاقة</button>
+    <div style="margin-top:10px;font-size:10px;color:var(--muted);border-top:1px solid #eee;padding-top:6px;">
+      TiqaPro Digital • المعقول ديجيتال | tiqapro.com
+    </div>
+  </div>
+</div>
+
+<script>
+  let curLang = 'ar';
+  const WA_NUM = '212600044893';
+
+  function toggleLang() {
+    curLang = curLang === 'ar' ? 'fr' : 'ar';
+    document.documentElement.lang = curLang;
+    document.documentElement.dir = curLang === 'ar' ? 'rtl' : 'ltr';
+    document.getElementById('langBtn').textContent = curLang === 'ar' ? 'FR' : 'عربي';
+    document.querySelectorAll('[data-ar]').forEach(el => {
+      el.textContent = el.getAttribute('data-' + curLang);
+    });
+    document.querySelectorAll('[data-ar-ph]').forEach(el => {
+      el.placeholder = el.getAttribute('data-' + curLang + '-ph');
+    });
+  }
+
+  function filterCat(cat, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.p-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+    });
+  }
+
+  function searchProducts() {
+    const q = document.getElementById('searchInput').value.toLowerCase();
+    document.querySelectorAll('.p-card').forEach(card => {
+      card.style.display = card.innerText.toLowerCase().includes(q) ? 'flex' : 'none';
+    });
+  }
+
+  function previewProduct(mediaEl) {
+    const card = mediaEl.closest('.p-card');
+    const imgSrc = mediaEl.querySelector('img').src;
+    const title = card.querySelector('.p-title').textContent;
+    const specs = card.querySelector('.p-specs').textContent;
+    const price = card.querySelector('.p-price').textContent;
+    const ref = card.querySelector('.badge-ref').textContent;
+    document.getElementById('modalImg').src = imgSrc;
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalSpecs').textContent = specs + ' (' + ref + ')';
+    document.getElementById('modalPrice').textContent = price;
+    document.getElementById('modalWaBtn').onclick = () => orderItem(`${title} (${price}) - ${ref}`);
+    document.getElementById('imgModal').style.display = 'flex';
+  }
+
+  function orderItem(item) {
+    const msg = `السلام عليكم دار الأطلس، بغيت نطلب أو نستفسر على هاد الموديل:
+*${item}*`;
+    window.open(`https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+
+  function calcSalon() {
+    const m = parseFloat(document.getElementById('metersInput').value) || 0;
+    const rate = parseFloat(document.getElementById('qualitySelect').value) || 750;
+    document.getElementById('totalEst').textContent = (m * rate).toLocaleString() + ' DH';
+  }
+
+  function sendCustomQuote() {
+    const m = document.getElementById('metersInput').value || '10';
+    const sel = document.getElementById('qualitySelect');
+    const qText = sel.options[sel.selectedIndex].text;
+    const city = document.getElementById('cityInput').value || 'أولاد تايمة';
+    const est = document.getElementById('totalEst').textContent;
+    const msg = `السلام عليكم، بغيت طلب تفصيل صالون بالمتر:
+- الطول: ${m} متر
+- الجودة: ${qText}
+- الثمن التقديري: ${est}
+- المدينة/الحي: ${city}`;
+    window.open(`https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+
+  function openQR() { document.getElementById('qrView').style.display = 'flex'; }
+  function closeQR() { document.getElementById('qrView').style.display = 'none'; }
+
+  if (new URLSearchParams(window.location.search).get('card') === '1') { openQR(); }
+</script>
+</body>
+</html>
